@@ -647,7 +647,7 @@ Developing this project helped me understand and practice:
 ---
 
 ---
-## Screenshots
+## 📸Screenshots
 <img width="1893" height="887" alt="Screenshot 2026-12-27 220013" src="https://github.com/user-attachments/assets/8719d8b4-1ff2-444c-a579-2864f45347ed" />
 <img width="1906" height="876" alt="Screenshot 2026-12-27 220254" src="https://github.com/user-attachments/assets/788d1b4d-658b-49b4-8b4e-a7673aae86cf" />
 <img width="1742" height="897" alt="Screenshot 2026-12-27 220200" src="https://github.com/user-attachments/assets/1212e23b-df48-4bde-ba13-b48883919ae9" />
