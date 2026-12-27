@@ -1,4 +1,4 @@
-@'
+
 # Dependencies
 node_modules/
 
@@ -6,8 +6,11 @@ node_modules/
 .env
 .env.*
 !.env.example
+
 backend/.env
 backend/.env.*
+!backend/.env.example
+
 frontend/.env
 frontend/.env.*
 
@@ -26,4 +29,3 @@ Thumbs.db
 # Editor settings
 .vscode/
 .idea/
-'@ | Set-Content -Encoding utf8 .gitignore
