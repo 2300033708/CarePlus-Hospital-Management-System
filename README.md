@@ -646,6 +646,18 @@ Developing this project helped me understand and practice:
 
 ---
 
+---
+## Screenshots
+<img width="1893" height="887" alt="Screenshot 2026-12-27 220013" src="https://github.com/user-attachments/assets/8719d8b4-1ff2-444c-a579-2864f45347ed" />
+<img width="1906" height="876" alt="Screenshot 2026-12-27 220254" src="https://github.com/user-attachments/assets/788d1b4d-658b-49b4-8b4e-a7673aae86cf" />
+<img width="1742" height="897" alt="Screenshot 2026-12-27 220200" src="https://github.com/user-attachments/assets/1212e23b-df48-4bde-ba13-b48883919ae9" />
+<img width="1876" height="887" alt="Screenshot 2026-12-27 220643" src="https://github.com/user-attachments/assets/d7d79867-baf6-4954-b54c-b3adb99ec487" />
+<img width="1885" height="898" alt="Screenshot 2026-12-27 220409" src="https://github.com/user-attachments/assets/ca117cba-a4cf-4e35-bda2-745551e57b42" />
+<img width="476" height="677" alt="Screenshot 2026-12-27 221001" src="https://github.com/user-attachments/assets/8ba41fef-140c-4902-bade-03efee94fcf9" />
+<img width="266" height="138" alt="Screenshot 2026-12-27 220912" src="https://github.com/user-attachments/assets/597a2ca0-6077-4853-9521-83239fcde81f" />
+<img width="1867" height="883" alt="Screenshot 2026-12-27 220739" src="https://github.com/user-attachments/assets/a3ff995f-3cab-49ff-b932-b42614918c6c" />
+
+---
 ## 👩‍💻 Author
 
 **Boggavarapu Naga Sai Lakshmi Nishitha**
